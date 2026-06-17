@@ -8,5 +8,3 @@ If your table controls height externally and ignores Z motion, remove the Z line
 
 Install path:
 Copy the file into your Vectric PostP folder, then restart Cut2D and select this post from the save toolpath dialog.
-
-If you want, I can generate a second version in inches and a variant using M62/M63 output mapping for your exact Swift-Cut wiring.
