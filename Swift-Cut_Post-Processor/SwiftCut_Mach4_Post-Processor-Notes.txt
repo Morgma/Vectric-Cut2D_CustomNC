@@ -1,0 +1,12 @@
+Important notes for Swift-Cut and Mach4:
+
+If your Swift-Cut Mach4 profile uses output toggles instead of spindle commands, replace M3 and M5 with your required codes, commonly M62 Pn and M63 Pn.
+
+Tune G4 P0.60 pierce delay and the Z values for pierce and cut height to your material and torch chart.
+
+If your table controls height externally and ignores Z motion, remove the Z lines from FIRST_PLUNGE, PLUNGE_MOVE, and RETRACT_MOVE.
+
+Install path:
+Copy the file into your Vectric PostP folder, then restart Cut2D and select this post from the save toolpath dialog.
+
+If you want, I can generate a second version in inches and a variant using M62/M63 output mapping for your exact Swift-Cut wiring.
